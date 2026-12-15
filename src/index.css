@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --dna-black: #000000;
+    --dna-surface: #070708;
+    --dna-card: #0c0c0e;
+    /* Refined, muted tone of the logo green so it feels architectural, not neon */
+    --dna-green: #9ec40a;
+    --dna-green-bright: #bced08;
+    --dna-green-muted: #7a9808;
+  }
+
+  html {
+    background-color: #000000;
+    color: #f4f4f5;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: auto;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  body {
+    background-color: #000000;
+    color: #f4f4f5;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+}
+
+.font-display {
+  font-family: 'Bebas Neue', 'Space Grotesk', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.font-heading {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+}
+
+/* Restrained custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f23;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7a9808;
+}
